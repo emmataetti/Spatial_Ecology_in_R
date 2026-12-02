@@ -69,3 +69,11 @@ im.loess(ndvi[[4]], ndvi[[3]], n=100, seed=2,
 
 
 
+
+
+
+
+
+
+
+

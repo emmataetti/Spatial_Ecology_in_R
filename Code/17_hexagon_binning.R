@@ -16,7 +16,7 @@ im.list()
 sentdol <- im.import("sentinel.dolomites")
 n <- ncell(sentdol) 
 l <- nlyr (sentdol)
-n+l # the total numer of data, huge dataset!
+n*l # the total numer of data, huge dataset!
 
 # common plot
 plot(sentdol[[1]], sentdol[[2]]) 

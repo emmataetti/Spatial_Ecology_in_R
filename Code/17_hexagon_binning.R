@@ -59,12 +59,12 @@ head(rn)
 # Applying the ggplot() function 
 # Common ggplot plot
 ggplot(rn, aes(x=x, y=y)) +
-  geom_point() +
+  geom_point() +    # usign points
   coord_fixed()
 
 # hexagon binning plot
 ggplot(rn, aes(x=x, y=y)) +
-  geom_hex() +
+  geom_hex() +     # using hex
   coord_fixed()
 
 # Hexagon binning plot
